@@ -1,0 +1,11 @@
+{
+  "name": "TodoApiTest",
+  "image": "mcr.microsoft.com/devcontainers/dotnet:10.0",
+  "forwardPorts": [5009, 7139],
+  "postCreateCommand": "dotnet restore && dotnet dev-certs https",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-dotnettools.csdevkit"]
+    }
+  }
+}
